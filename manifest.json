@@ -1,0 +1,24 @@
+{
+  "name": "JejakKarbonKu — Corporate ESG & Carbon Tracker",
+  "short_name": "JejakKarbonKu",
+  "description": "Aplikasi pelacak jejak karbon dan gaya hidup berkelanjutan Great Giant Foods.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#4b7a5b",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
